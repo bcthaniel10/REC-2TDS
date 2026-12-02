@@ -1,0 +1,140 @@
+:root {
+  --cor-primaria: #ff6b81;
+  --cor-secundaria: #5352ed;
+  --cor-fundo: #f8f9fa;
+  --cor-texto: #2f3542;
+  --cor-card: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  line-height: 1.6;
+}
+
+header {
+  background: linear-gradient(135deg, var(--cor-primaria), var(--cor-secundaria));
+  color: white;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+}
+
+nav {
+  background-color: white;
+  padding: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  flex-wrap: wrap;
+}
+
+nav button {
+  background: none;
+  border: 2px solid var(--cor-secundaria);
+  color: var(--cor-secundaria);
+  padding: 0.5rem 1.2rem;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav button:hover, nav button.ativo {
+  background-color: var(--cor-secundaria);
+  color: white;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.grid-produtos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: var(--cor-card);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.icone-produto {
+  font-size: 3.5rem;
+  text-align: center;
+  margin-bottom: 1rem;
+  background: #f1f2f6;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.categoria-tag {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: var(--cor-primaria);
+  font-weight: bold;
+}
+
+.card h3 {
+  margin: 0.3rem 0;
+  font-size: 1.2rem;
+}
+
+.preco {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: var(--cor-secundaria);
+  margin: 0.8rem 0;
+}
+
+.btn-comprar {
+  background-color: #2ed573;
+  color: white;
+  border: none;
+  padding: 0.8rem;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  display: block;
+  transition: background 0.3s;
+}
+
+.btn-comprar:hover {
+  background-color: #26af61;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  margin-top: 3rem;
+  background-color: #2f3542;
+  color: white;
+  font-size: 0.9rem;
+}

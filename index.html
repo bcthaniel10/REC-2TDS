@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Papelaria Criativa | Materiais Escolares e Escritório</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>✏️ Papelaria Criativa</h1>
+    <p>Tudo para seus estudos, organização e projetos artísticos</p>
+  </header>
+
+  <nav>
+    <button class="ativo" onclick="filtrar('todos', this)">Todos</button>
+    <button onclick="filtrar('escrita', this)">Escrita</button>
+    <button onclick="filtrar('cadernos', this)">Cadernos</button>
+    <button onclick="filtrar('escritorio', this)">Escritório</button>
+  </nav>
+
+  <main class="container">
+    <div class="grid-produtos" id="lista-produtos"></div>
+  </main>
+
+  <footer>
+    <p>© 2026 Papelaria Criativa - Todos os direitos reservados.</p>
+    <p>Atendimento de Segunda a Sábado, das 9h às 18h.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
