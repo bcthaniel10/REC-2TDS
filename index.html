@@ -3,30 +3,91 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Papelaria Criativa | Materiais Escolares e Escritório</title>
+  <title>Ateliê Papel & Cor | Papelaria Criativa e Aesthetic</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header>
-    <h1>✏️ Papelaria Criativa</h1>
-    <p>Tudo para seus estudos, organização e projetos artísticos</p>
+  <!-- Barra Superior -->
+  <div class="top-bar">
+    ✨ Frete grátis para compras acima de R$ 150 • Envio rápido para todo o Brasil
+  </div>
+
+  <!-- Cabeçalho -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">Ateliê <span>Papel & Cor</span></a>
+
+      <div class="search-box">
+        <input type="text" id="campo-busca" placeholder="Buscar canetas, planners, cadernos..." onkeyup="buscarProdutos()">
+        <span>🔍</span>
+      </div>
+
+      <button class="cart-btn" onclick="abrirCarrinho()">
+        🛍️ Sacola <span id="contador-carrinho">0</span>
+      </button>
+    </div>
   </header>
 
-  <nav>
-    <button class="ativo" onclick="filtrar('todos', this)">Todos</button>
-    <button onclick="filtrar('escrita', this)">Escrita</button>
-    <button onclick="filtrar('cadernos', this)">Cadernos</button>
-    <button onclick="filtrar('escritorio', this)">Escritório</button>
-  </nav>
+  <!-- Banner Principal -->
+  <section class="hero">
+    <div class="hero-content">
+      <span class="hero-badge">Nova Coleção 2026</span>
+      <h1>Transforme sua rotina de estudos e trabalho com charme.</h1>
+      <p>Planners, cadernos inteligentes, canetas em gel e itens selecionados para deixar sua mesa inspiradora.</p>
+      <a href="#vitrine" class="btn-hero">Explorar Coleção ↓</a>
+    </div>
+    <div class="hero-image">
+      <img src="https://unsplash.com" alt="Materiais de papelaria aesthetic">
+    </div>
+  </section>
 
-  <main class="container">
+  <!-- Filtros e Vitrine -->
+  <main class="container" id="vitrine">
+    <div class="section-header">
+      <h2>Nossos Queridinhos</h2>
+      <div class="filtros">
+        <button class="filtro-btn ativo" onclick="filtrar('todos', this)">Todos</button>
+        <button class="filtro-btn" onclick="filtrar('escrita', this)">Escrita</button>
+        <button class="filtro-btn" onclick="filtrar('cadernos', this)">Cadernos & Planners</button>
+        <button class="filtro-btn" onclick="filtrar('organizacao', this)">Organização</button>
+      </div>
+    </div>
+
     <div class="grid-produtos" id="lista-produtos"></div>
   </main>
 
+  <!-- Gaveta do Carrinho Lateral -->
+  <div class="overlay" id="overlay" onclick="fecharCarrinho()"></div>
+  <aside class="carrinho-drawer" id="carrinho-drawer">
+    <div class="carrinho-header">
+      <h3>Sua Sacola 🛍️</h3>
+      <button class="fechar-btn" onclick="fecharCarrinho()">✕</button>
+    </div>
+    <div class="carrinho-itens" id="carrinho-itens">
+      <p class="carrinho-vazio">Sua sacola está vazia no momento.</p>
+    </div>
+    <div class="carrinho-footer">
+      <div class="total-row">
+        <span>Total do Pedido:</span>
+        <strong id="carrinho-total">R$ 0,00</strong>
+      </div>
+      <button class="btn-finalizar" onclick="finalizarWhatsApp()">
+        Finalizar Pedido no WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <!-- Rodapé -->
   <footer>
-    <p>© 2026 Papelaria Criativa - Todos os direitos reservados.</p>
-    <p>Atendimento de Segunda a Sábado, das 9h às 18h.</p>
+    <div class="footer-content">
+      <h3>Ateliê Papel & Cor</h3>
+      <p>Feito com carinho para apaixonados por papelaria.</p>
+      <p class="copyright">© 2026 Ateliê Papel & Cor. Todos os direitos reservados.</p>
+    </div>
   </footer>
 
   <script src="script.js"></script>
